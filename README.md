@@ -1,1 +1,11 @@
-# marketing-campaign-analysis
+data/marketing_data.csv
+date,channel,spend,revenue,customers_acquired
+2024-01-01,Facebook,1000,4000,50
+2024-01-02,Google,1500,5000,60
+2024-01-03,Instagram,800,3000,40
+2024-01-04,Facebook,1200,4200,55
+2024-01-05,Google,1800,6000,70
+2024-01-06,Instagram,900,3200,45
+2024-01-07,Facebook,1100,4100,52
+2024-01-08,Google,1600,5500,65
+2024-01-09,Instagram,950,3300,48
